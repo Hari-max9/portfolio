@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title> | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Hari Venkata Kiran.V</h1>
+        <p>Full Stack Developer | Fresher</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am a Full Stack Developer fresher with knowledge of Python, SQL, HTML, CSS, JavaScript, Bootstrap, and Flexbox. I enjoy building responsive web applications and writing clean, efficient code. I am currently expanding my skills by learning React.js and Node.js to become a complete full stack developer.</p>
+    </section>
+
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>Python</li>
+            <li>SQL</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Login Page</h3>
+            <p>Responsive login page using HTML & CSS.</p>
+        </div>
+        <div class="project">
+            <h3>Flavour Fiesta</h3>
+            <p>Explore a variety of delicious receipes with easy steps.</p>
+        </div>
+        <div class="project">
+            <h3>To-Do App</h3>
+            <p>Simple JavaScript based task manager.</p>
+        </div>
+        <div class="project">
+            <h3>HireNova</h3>
+            <p>This website helps you intract with Industry experts.</p>
+        </div>
+        <div class="project">
+            <h3>Travel Portal Website</h3>
+            <p>A Modern website that allows users to book trips and view their itineraries.</p>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact</h2>
+        <p>Email: kiranvadlamudi253@gmail.com</p>
+        <p>GitHub: github.com/Hari-max9</p>
+        <p>LinkedIn: https://www.linkedin.com/in/hari-venkata-kiran-vadlamudi-438b2630a/</p>
+    </section>
+
+</body>
+
+</html>
